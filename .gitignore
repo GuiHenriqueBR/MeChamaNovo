@@ -6,3 +6,11 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Local tool/runtime artifacts
+.playwright-mcp/
+.vscode/mcp.json
+supabase/.temp/
+
+# AutoClaw KDream data
+.autoclaw/

@@ -1,0 +1,304 @@
+- generic [ref=e3]:
+  - button "Ver como Profissional" [ref=e167]
+  - main [ref=e4]:
+    - generic [ref=e169]:
+      - generic [ref=e170]:
+        - generic [ref=e171]:
+          - generic [ref=e172]:
+            - img "MeChama" [ref=e174]
+            - paragraph [ref=e175]: Bem-vindo ao MeChama
+          - heading "Olá! O que você precisa?" [level=1] [ref=e176]
+        - generic [ref=e177]:
+          - generic:
+            - img
+          - 'textbox "Ex: instalar ar-condicionado, pintar quarto..." [ref=e178]'
+        - generic [ref=e179]:
+          - button "Buscar Profissional" [ref=e180]:
+            - img [ref=e181]
+            - text: Buscar Profissional
+          - button "Sou Profissional" [ref=e184]:
+            - img [ref=e185]
+            - text: Sou Profissional
+      - generic [ref=e188]:
+        - generic [ref=e189]:
+          - generic [ref=e190]:
+            - heading "Categorias" [level=2] [ref=e191]
+            - button "Ver todas" [ref=e192]:
+              - text: Ver todas
+              - img [ref=e193]
+          - generic [ref=e195]:
+            - button "Ar-condicionado Instalação, limpeza e manutenção" [ref=e196]:
+              - img [ref=e198]
+              - generic [ref=e202]: Ar-condicionado
+              - generic [ref=e203]: Instalação, limpeza e manutenção
+            - button "Pintura Residencial e comercial" [ref=e204]:
+              - img [ref=e206]
+              - generic [ref=e210]: Pintura
+              - generic [ref=e211]: Residencial e comercial
+            - button "Elétrica Instalação e reparos" [ref=e212]:
+              - img [ref=e214]
+              - generic [ref=e216]: Elétrica
+              - generic [ref=e217]: Instalação e reparos
+            - button "Hidráulica Encanamento e vazamentos" [ref=e218]:
+              - img [ref=e220]
+              - generic [ref=e223]: Hidráulica
+              - generic [ref=e224]: Encanamento e vazamentos
+            - button "Limpeza Residencial e pós-obra" [ref=e225]:
+              - img [ref=e227]
+              - generic [ref=e230]: Limpeza
+              - generic [ref=e231]: Residencial e pós-obra
+            - button "Montagem Móveis e estruturas" [ref=e232]:
+              - img [ref=e234]
+              - generic [ref=e236]: Montagem
+              - generic [ref=e237]: Móveis e estruturas
+            - button "Jardinagem Poda, plantio e paisagismo" [ref=e238]:
+              - img [ref=e240]
+              - generic [ref=e243]: Jardinagem
+              - generic [ref=e244]: Poda, plantio e paisagismo
+            - button "Reformas Pequenas e grandes reformas" [ref=e245]:
+              - img [ref=e247]
+              - generic [ref=e251]: Reformas
+              - generic [ref=e252]: Pequenas e grandes reformas
+        - generic [ref=e253]:
+          - generic [ref=e255]:
+            - img [ref=e257]
+            - generic [ref=e259]:
+              - heading "SOS Emergência" [level=3] [ref=e260]
+              - paragraph [ref=e261]: Precisa de um profissional agora? Encontre os melhores em minutos.
+          - button "Acionar SOS Agora" [ref=e262]:
+            - img [ref=e263]
+            - text: Acionar SOS Agora
+        - generic [ref=e266]:
+          - button "Favoritos" [ref=e267]:
+            - img [ref=e269]
+            - generic [ref=e271]: Favoritos
+          - button "Avisos" [ref=e272]:
+            - img [ref=e274]
+            - generic [ref=e277]: Avisos
+          - button "Indicar" [ref=e278]:
+            - img [ref=e280]
+            - generic [ref=e284]: Indicar
+          - button "Ajuda" [ref=e285]:
+            - img [ref=e287]
+            - generic [ref=e290]: Ajuda
+        - generic [ref=e291]:
+          - heading "Como Funciona" [level=2] [ref=e292]
+          - generic [ref=e293]:
+            - generic [ref=e294]:
+              - generic [ref=e295]: "1"
+              - generic [ref=e296]:
+                - heading "Descreva" [level=3] [ref=e297]
+                - paragraph [ref=e298]: Conte o que você precisa e envie fotos do problema.
+            - generic [ref=e299]:
+              - generic [ref=e300]: "2"
+              - generic [ref=e301]:
+                - heading "Conecte-se" [level=3] [ref=e302]
+                - paragraph [ref=e303]: Encontre profissionais verificados, compare avaliações e preços.
+            - generic [ref=e304]:
+              - generic [ref=e305]: "3"
+              - generic [ref=e306]:
+                - heading "Pague com segurança" [level=3] [ref=e307]
+                - paragraph [ref=e308]: O pagamento fica em custódia até você aprovar o serviço.
+        - generic [ref=e309]:
+          - heading "Por que escolher o MeChama?" [level=2] [ref=e310]
+          - generic [ref=e311]:
+            - generic [ref=e312]:
+              - img [ref=e314]
+              - heading "Custódia Segura" [level=3] [ref=e317]
+              - paragraph [ref=e318]: Seu dinheiro protegido até aprovar o serviço.
+            - generic [ref=e319]:
+              - img [ref=e321]
+              - heading "Preço Justo IA" [level=3] [ref=e329]
+              - paragraph [ref=e330]: Inteligência artificial garante preços competitivos.
+            - generic [ref=e331]:
+              - img [ref=e333]
+              - heading "Profissionais Verificados" [level=3] [ref=e336]
+              - paragraph [ref=e337]: Todos passam por validação de identidade e qualificação.
+            - generic [ref=e338]:
+              - img [ref=e340]
+              - heading "Suporte 24h" [level=3] [ref=e342]
+              - paragraph [ref=e343]: Equipe disponível a qualquer hora para te ajudar.
+        - generic [ref=e345]:
+          - generic [ref=e346]:
+            - paragraph [ref=e347]: 1.000+
+            - paragraph [ref=e348]: Profissionais cadastrados
+          - generic [ref=e349]:
+            - generic [ref=e350]:
+              - paragraph [ref=e351]: "4.8"
+              - img [ref=e352]
+            - paragraph [ref=e354]: Média de avaliação
+        - generic [ref=e355]:
+          - heading "O que dizem nossos clientes" [level=2] [ref=e357]
+          - generic [ref=e358]:
+            - generic [ref=e359]:
+              - generic [ref=e360]:
+                - img "João M." [ref=e361]
+                - generic [ref=e362]:
+                  - paragraph [ref=e363]: João M.
+                  - generic [ref=e364]:
+                    - img [ref=e365]
+                    - img [ref=e367]
+                    - img [ref=e369]
+                    - img [ref=e371]
+                    - img [ref=e373]
+              - paragraph [ref=e375]: Excelente profissional! Chegou no horário e fez o serviço rapidamente.
+            - generic [ref=e376]:
+              - generic [ref=e377]:
+                - img "Maria S." [ref=e378]
+                - generic [ref=e379]:
+                  - paragraph [ref=e380]: Maria S.
+                  - generic [ref=e381]:
+                    - img [ref=e382]
+                    - img [ref=e384]
+                    - img [ref=e386]
+                    - img [ref=e388]
+                    - img [ref=e390]
+              - paragraph [ref=e392]: Bom trabalho, apartamento ficou limpo. Só atrasou um pouco.
+            - generic [ref=e393]:
+              - generic [ref=e394]:
+                - img "Pedro R." [ref=e395]
+                - generic [ref=e396]:
+                  - paragraph [ref=e397]: Pedro R.
+                  - generic [ref=e398]:
+                    - img [ref=e399]
+                    - img [ref=e401]
+                    - img [ref=e403]
+                    - img [ref=e405]
+                    - img [ref=e407]
+              - paragraph [ref=e409]: Carlos é demais! Instalou meu ar-condicionado com muita técnica.
+            - generic [ref=e410]:
+              - generic [ref=e411]:
+                - img "Ana L." [ref=e412]
+                - generic [ref=e413]:
+                  - paragraph [ref=e414]: Ana L.
+                  - generic [ref=e415]:
+                    - img [ref=e416]
+                    - img [ref=e418]
+                    - img [ref=e420]
+                    - img [ref=e422]
+                    - img [ref=e424]
+              - paragraph [ref=e426]: Lucas montou toda a cozinha em um dia. Super organizado!
+        - generic [ref=e427]:
+          - generic [ref=e428]:
+            - heading "Profissionais em Destaque" [level=2] [ref=e429]
+            - button "Ver todos" [ref=e430]:
+              - text: Ver todos
+              - img [ref=e431]
+          - generic [ref=e433]:
+            - generic [ref=e434] [cursor=pointer]:
+              - img "Carlos Silva" [ref=e436]
+              - generic [ref=e438]:
+                - img "Carlos Silva" [ref=e439]
+                - heading "Carlos Silva" [level=3] [ref=e440]
+                - paragraph [ref=e441]: Ar-condicionado
+                - generic [ref=e442]:
+                  - img [ref=e443]
+                  - generic [ref=e445]: "4.9"
+                  - generic [ref=e446]: (124)
+                - generic [ref=e447]:
+                  - generic [ref=e448]: MeChama Academy
+                  - generic [ref=e449]: Preço Justo IA
+            - generic [ref=e450] [cursor=pointer]:
+              - img "Ana Souza" [ref=e452]
+              - generic [ref=e454]:
+                - img "Ana Souza" [ref=e455]
+                - heading "Ana Souza" [level=3] [ref=e456]
+                - paragraph [ref=e457]: Pintura
+                - generic [ref=e458]:
+                  - img [ref=e459]
+                  - generic [ref=e461]: "4.8"
+                  - generic [ref=e462]: (89)
+                - generic [ref=e464]: Preço Justo IA
+            - generic [ref=e465] [cursor=pointer]:
+              - img "Roberto Gomes" [ref=e467]
+              - generic [ref=e469]:
+                - img "Roberto Gomes" [ref=e470]
+                - heading "Roberto Gomes" [level=3] [ref=e471]
+                - paragraph [ref=e472]: Elétrica
+                - generic [ref=e473]:
+                  - img [ref=e474]
+                  - generic [ref=e476]: "5"
+                  - generic [ref=e477]: (210)
+                - generic [ref=e478]:
+                  - generic [ref=e479]: MeChama Academy
+                  - generic [ref=e480]: Top Avaliado
+            - generic [ref=e481] [cursor=pointer]:
+              - img "Mariana Costa" [ref=e483]
+              - generic [ref=e485]:
+                - img "Mariana Costa" [ref=e486]
+                - heading "Mariana Costa" [level=3] [ref=e487]
+                - paragraph [ref=e488]: Limpeza
+                - generic [ref=e489]:
+                  - img [ref=e490]
+                  - generic [ref=e492]: "4.7"
+                  - generic [ref=e493]: (156)
+                - generic [ref=e494]:
+                  - generic [ref=e495]: Preço Justo IA
+                  - generic [ref=e496]: Verificado
+            - generic [ref=e497] [cursor=pointer]:
+              - img "Fernando Lima" [ref=e499]
+              - generic [ref=e501]:
+                - img "Fernando Lima" [ref=e502]
+                - heading "Fernando Lima" [level=3] [ref=e503]
+                - paragraph [ref=e504]: Hidráulica
+                - generic [ref=e505]:
+                  - img [ref=e506]
+                  - generic [ref=e508]: "4.6"
+                  - generic [ref=e509]: (78)
+                - generic [ref=e511]: MeChama Academy
+            - generic [ref=e512] [cursor=pointer]:
+              - img "Lucas Pereira" [ref=e514]
+              - generic [ref=e516]:
+                - img "Lucas Pereira" [ref=e517]
+                - heading "Lucas Pereira" [level=3] [ref=e518]
+                - paragraph [ref=e519]: Montagem
+                - generic [ref=e520]:
+                  - img [ref=e521]
+                  - generic [ref=e523]: "4.9"
+                  - generic [ref=e524]: (203)
+                - generic [ref=e525]:
+                  - generic [ref=e526]: Top Avaliado
+                  - generic [ref=e527]: Verificado
+        - generic [ref=e528]:
+          - heading "Perguntas Frequentes" [level=2] [ref=e529]
+          - generic [ref=e530]:
+            - button "O que é o MeChama?" [ref=e532]:
+              - generic [ref=e533]: O que é o MeChama?
+              - img [ref=e534]
+            - button "Como funciona o pagamento por custódia?" [ref=e537]:
+              - generic [ref=e538]: Como funciona o pagamento por custódia?
+              - img [ref=e539]
+            - button "Os profissionais são verificados?" [ref=e542]:
+              - generic [ref=e543]: Os profissionais são verificados?
+              - img [ref=e544]
+            - button "Posso cancelar um serviço?" [ref=e547]:
+              - generic [ref=e548]: Posso cancelar um serviço?
+              - img [ref=e549]
+            - button "Como funciona o SOS Emergência?" [ref=e552]:
+              - generic [ref=e553]: Como funciona o SOS Emergência?
+              - img [ref=e554]
+            - button "Como faço para indicar um amigo?" [ref=e557]:
+              - generic [ref=e558]: Como faço para indicar um amigo?
+              - img [ref=e559]
+        - generic [ref=e561]:
+          - heading "Pronto para começar?" [level=2] [ref=e562]
+          - paragraph [ref=e563]: Encontre o profissional ideal em minutos.
+          - button "Buscar Agora" [ref=e564]:
+            - text: Buscar Agora
+            - img [ref=e565]
+  - navigation [ref=e567]:
+    - button "Início" [ref=e568]:
+      - img [ref=e570]
+      - generic [ref=e573]: Início
+    - button "Buscar" [ref=e574]:
+      - img [ref=e576]
+      - generic [ref=e579]: Buscar
+    - button "Pedidos" [ref=e580]:
+      - img [ref=e582]
+      - generic [ref=e586]: Pedidos
+    - button "Pay" [ref=e587]:
+      - img [ref=e589]
+      - generic [ref=e592]: Pay
+    - button "Perfil" [ref=e593]:
+      - img [ref=e595]
+      - generic [ref=e599]: Perfil

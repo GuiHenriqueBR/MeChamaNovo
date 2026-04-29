@@ -1,0 +1,40 @@
+- main [ref=e4]:
+  - generic [ref=e8]:
+    - generic [ref=e10]:
+      - button [ref=e11]:
+        - img [ref=e12]
+      - generic [ref=e14]:
+        - img "MeChama" [ref=e15]
+        - generic [ref=e16]: MeChama
+      - generic [ref=e17]: Passo 1 de 3
+    - generic [ref=e24]:
+      - generic [ref=e25]:
+        - heading "Sobre você" [level=2] [ref=e26]
+        - paragraph [ref=e27]: Conte-nos um pouco sobre você
+      - generic [ref=e28]:
+        - generic [ref=e29]: Nome completo *
+        - generic [ref=e30]:
+          - img [ref=e31]
+          - textbox "Seu nome" [ref=e34]
+      - generic [ref=e35]:
+        - generic [ref=e36]: Telefone *
+        - generic [ref=e37]:
+          - img [ref=e38]
+          - textbox "(11) 99999-9999" [ref=e40]
+      - generic [ref=e41]:
+        - generic [ref=e42]: Email *
+        - generic [ref=e43]:
+          - img [ref=e44]
+          - textbox "seu@email.com" [ref=e47]
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - img [ref=e50]
+          - generic [ref=e53]: Sou Profissional
+        - button [ref=e54]
+    - generic [ref=e56]:
+      - button "Voltar" [ref=e57]:
+        - img [ref=e58]
+        - text: Voltar
+      - button "Próximo" [ref=e60]:
+        - text: Próximo
+        - img [ref=e61]
